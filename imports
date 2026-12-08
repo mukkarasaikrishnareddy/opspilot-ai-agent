@@ -1,0 +1,13 @@
+
++--------------------------------------------------------------------------+
+| Import            |        Responsibility                                |
+|-------------------|---------------------------------------------         |
+| `ChatOllama`      | Connects to Qwen                                     |
+| `tool`            | Converts a Python function into an LLM-callable tool |
+| `HumanMessage`    | Represents user input                                |
+| `StateGraph`      | Creates the agent workflow                           |
+| `MessagesState`   | Stores conversation messages                         |
+| `START`           | Marks the beginning of the graph                     |
+| `ToolNode`        | Executes requested tools                             |
+| `tools_condition` | Routes execution based on tool calls                 |
++--------------------------------------------------------------------------+
